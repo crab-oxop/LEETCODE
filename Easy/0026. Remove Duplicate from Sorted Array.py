@@ -17,6 +17,19 @@ class Solution(object):
         nums[:] = [y for y in nums if y != -123456789]
 
         return (x - xx)
+
+#Non-Dupe Array and Simpler Code
+class Solution(object):
+    def removeDuplicates(self, nums):
+        new = 0
+        prev = -999999999
+        for i in range (len(nums)):
+            if(nums[i] > prev):
+                nums[new] = nums[i]
+                new += 1
+                prev = nums[i]
+        return new
+                
         
 
 
