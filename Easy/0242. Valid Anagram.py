@@ -16,3 +16,17 @@ class Solution(object):
         if counts == countt:
             return True
         return False
+#Simpler but copied Algo from NeetCode
+#Line 26 and Line 30 are new things to be aware of
+import string
+class Solution(object):
+    def isAnagram(self, s, t):
+        if(len(s) != len(t)):
+            return False
+        count = {char: 0 for char in string.ascii_lowercase}
+        for i in range(len(s)):
+            count[s[i]] += 1
+            count[t[i]] -= 1
+        if any (val != 0 for val in count.values()):
+            return False
+        return True
