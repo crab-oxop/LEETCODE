@@ -1,7 +1,7 @@
 #Ver with Duplicate array
 class Solution(object):
     def removeDuplicates(self, nums):
-        prev = -999999
+        prev = -9999
         arr = []
         count = 0
         xx = 0
