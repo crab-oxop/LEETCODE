@@ -1,3 +1,4 @@
+#Note this should be reviewed, I need to understand the concepts
 from collections import defaultdict
 class Solution(object):
     def topKFrequent(self, nums, k):
