@@ -12,7 +12,7 @@ class Solution(object):
                 letter[signature] = []
             letter[signature].append(strs[i])
         return list(letter.values())
-#Slightly better version
+#Slightly better version, but still not great
 import string
 class Solution(object):
     def groupAnagrams(self, strs):
