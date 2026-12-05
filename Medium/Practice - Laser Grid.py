@@ -1,4 +1,3 @@
-#Roblox Prac
 def solution(n, m, r, c, laser_rows, laser_cols):
     # n x m grid. Robot starts at (r, c); the start cell is always safe.
     # Each laser row / laser column is deadly along its whole length.
